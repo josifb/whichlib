@@ -90784,7 +90784,7 @@
  },
  "RadarLabWeb3/radarlab-sdk": {
   "npm": null,
-  "checkedAt": "2026-12-03T07:36:11.421Z"
+  "checkedAt": "2026-12-16T17:21:26.652Z"
  },
  "ll0402733-sys/X-MingLin_Crypto": {
   "npm": null,
@@ -95281,7 +95281,7 @@
  },
  "panxxpan/Tela-H3-Studio": {
   "pypi": null,
-  "checkedAt": "2026-12-06T15:46:19.702Z"
+  "checkedAt": "2026-12-16T17:21:26.652Z"
  },
  "EspressoSystems/PQSB": {
   "pypi": null,
@@ -96330,7 +96330,7 @@
  },
  "HRuiCcc/RuiC-MusicDock": {
   "pypi": null,
-  "checkedAt": "2026-12-07T19:46:54.459Z"
+  "checkedAt": "2026-12-16T17:21:26.652Z"
  },
  "Dippp10-ally/repo-n37-47701288726": {
   "pypi": null,
@@ -107733,5 +107733,1233 @@
  "StanislavV01/pdfctx": {
   "pypi": "pdfctx",
   "checkedAt": "2026-12-16T02:26:23.769Z"
+ },
+ "TiElixir/blender-anything": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "naklecha/caramel-2": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "MiG-NJU/MiniSkydive": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "petravicaleksas/Neurex": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "TeamBitChord/BitChord-PC": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "howtomakeaname/dsh-skydive": {
+  "npm": "dsh-skydive",
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "phannho1232/bct-compliance": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "saudid0s/1404hen": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "AlphaPilotHQ/apilot": {
+  "pypi": "apilot",
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "RosanaL/TokenGotchi": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Amon0x/noita-eyes": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "archana073073/python": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Temperature-ai/RCPT": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "sahilmahendrakar/opendive": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "M1ck0/halcyon": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "dinosn/CVE-2026-127507": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "ProbiusOfficial/CVE-2026-127507": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "AutonomOps/OpenDevv": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "yanstd888/awesome-free-ai": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "SamG-Coder/iso-rpg-engine": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "16159910/lesson-to-3d-video": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Prithvi-Web/cinematic-city-blender": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "skolastick/ComfyUI-MiniMaxH3-Accelerator": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "AaronGrity/DFT-Harness": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "ShengqianChen/Skydive-Humanoid": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "ethanplusai/tempu": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "vinayakgavariya/techfest-2026-iitb-workshop": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Els00Qan/ok-sp": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "DogDogWoW/game-automation-framework": {
+  "pypi": "game-automation-framework",
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "MasterZhou1/autoresearch-scaling": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "DogDogWoW/automation-knowledge-system": {
+  "pypi": "automation-knowledge-system",
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "shaun071212-cell/MiOS-NTM-Theme-Design": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "naruya/gvrm": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Hormerty/SecDailyBrief": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "SirilLM/siri-llm": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "ankurdotio/open-agent": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "kaushalboii/rewind": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "EnergySenior/downalbum-facebook-photo-downloader": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "TheAndreyZakharov/StreamDock-FIFINE-D6PRO-macOS-Plugins": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "DesireShopkeeperYell/it-service-desk-software": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "kaushalboii/what-can-we-create-next": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "dfolloni82/x-filter": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "d-kavinraja/openbridge": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "pedieth/stylus-guardian": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "qxu721572-blip/NightDesk": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "0xlin888/lxauto": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "yjh051108/dsh-advisor": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "CarlosShaoting/CodexChat": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "liyupi/yupi-x-helper": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "buabilerkimler-png/pirate-shop-claimer": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "finktheartist/kaiju-ui": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Crain99/bohrium2api": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "PlugPlayStudio/twitch-adblock": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "HeaSec/dsh-pentest-tianji": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "dei-biz/markdown-viewer": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Propeople2/EstacaoRF95": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "pansrokaofficial/design-pragmatizer": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "DAIpotato252/resume-expert": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Hukerr/macdeck": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "YESUBLunlock/antigravity-android": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "rizamohamedt/nori": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "SneakyTran/petpeek": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "zy-Fan-1/YanPlugin-collab-board": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Nurik1002/claude-self-edit-context": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "giovani-junior-dev/vitrine-skill": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "shariefabdelmonem/EnglishMap": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "PengWu-wp/agy-powertools-mods-sticky-board": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "mydsse/cf-borrowed-exit-clock": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Edigax/ZeroDrift": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "jamesmontemagno/studio-mixer": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "OrhanPolatHzl/Nodini": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "jasonzh0/blocked-by-theo": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Y4nn1kA/betriebswuchtsimulation": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "nexoratechsolutions/crumboff": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "kuan198-lab/yantu-jiye-skill": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Lucien-Script/agent-company": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Reza11ta/todo-app": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "HugMoraes/gemini-cli-workflow": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Flzhdlqslekdy/Riko-archive": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "mahocitrus/Maho-s-File-Manager": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Sunlight-Yu/dafeiyu-android": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "jyomama02-web/luau-bytecode-explorer": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "zhuchenyan212/wecom-lifecycle-insight": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "liuDR-pheno/campus-run": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "MinEagle/antigravity-dsh-dispatcher": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "zh1end92/sculta-lookdev": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "midudev/cloudinary-claimable-cloud": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "zhuchenyan212/wecom-capacity-alert": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "CiviiShit/dsh-my-questions": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Tahamftech3/Mi-escuela": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "veymay/telegram-id-bot": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "feng930812/wufeng-school-simulator": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Emilloo/Chess_cheat": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "zhuchenyan212/wecom-fission-planner": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "yashasl/portfolio": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "violin321/searxph": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "xpatryq134/codefrog_bankapp": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Verisw/dsh-skydive": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Anil-matcha/awesome-open-source-saas-alternatives": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "zhuchenyan212/wecom-bi-dashboard": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "zhuchenyan212/wecom-contact-dedupe": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "zhuchenyan212/wecom-service-desk": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "rzd6gv6hc4-stack/hghubx-huangguo-source": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "zhuchenyan212/wecom-acquisition-ops": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "TwinJades/magpie-agent-tokenworks": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "kjp-gwi/zhimengyuan": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Harsh496-rajput/bugtrace": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Shiaoming123/MosaicReader": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "yhny1001/Ai_Moba-LOL_Arena": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "sueenthear/wuxia_lan_pvp": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "ithtelab/swan-ui": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Evoverse-Lab/podpost": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "flicoBanna/flicoAgent": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Liamrjohnston/shotlist": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "erikolsson/linje-82": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Jovian-Dsouza/esp32-wake-pc": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "rezanory/radlina-remote-mcp-community": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "featheroffdust/Rayfolio": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "manycore-research/PopAct": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "DilecPadovani/OneNote-Ink-Exporter": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Minireel/minireel-web": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "ashmitkhurana/mindspace": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "amanverasia/estudely-tools": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "lazy-ants/mirror-maze": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "jigsaw-wxf/mini-cordis": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "mohsinmomin440/portfolio": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Mohammed-Darrige/multilingual-voice-agent": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "danjdewhurst/simwren": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "ramgopal99/saydo": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Gravxd/clippy": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "lazy-ants/agent-orchestra": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "chrischarli/ci-bloat-guard": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Very-Fine-Software/obsidian-vf-comments": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "direkturcrypto/game-survival-land": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "lazy-ants/uptime-pulse": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "lazy-ants/webhook-guard": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "hairyf/dsh-niub": {
+  "npm": "dsh-niub",
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Nodoubvt/opencode-orc": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "cephyrixzyth/Biblionox": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "better-712/bgsim-replay": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "studio-saeom/ggrid": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "fryzzeo/Duel": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "justinh2948-hash/campus-notice-system": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Cerbur/dsh-deepdive": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "RasikhAli/Turnitout-by-Agnific": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "saf3d0s/skManager": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "axelandreyrv-dotcom/finanzas": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "WhaleInColdSky/pi-tone-rewrite": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "jamescarr/hocuspocus-http-fallback": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "elith-co-jp/english-pronounciation-feedback": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "boxuangyang626/chaoxing-signin-poll": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Sreehariwj/vazhikaatti": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Scartrace/scartrace": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "The-Thought-Magician/copy-pasta": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Udaythedev/laila": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "scuhot/courier": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Nesqkk/RepUP": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "wuyangmiemiecheng-hue/enargeia-studio": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "carloslopes19/Teste_Tecnico": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "mdsabibahamedsad/Open-Skydive": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "worty76/pulse": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "llowkeyll/facet-ui": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "selimagirel/OpenSprite": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "M-Colley/MailDates": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Skulli485/project-mirror": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "VoidmatrixHeathcliff/dsh-xqcify": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Nidheesh2008/IntelliBOQ-AI": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "CoeusInstitute/hermes-workstation-os": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "codercor/difftorule": {
+  "npm": "difftorule",
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Atlas-AT/atlas-market-mcp": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "alexanderdentidev/aid": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "johannstark/claude-agents-hub": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "AdamRussak/graphify-studio": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "yangxu52/dsh-niu-shell": {
+  "npm": "dsh-niu-shell",
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "agi-paishu/YuceAgent": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "mahmoud-medhat279/mahmoud-medhat": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "canyrtcn/Pinlist": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Gaya5322/layoutlint": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "aminkhandev92/guardkit": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "milyes/repo": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "scuhot/kestrel": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Julija-LV/neural-bricks": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "sohanahamed14/hishabe-khata": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "SamuelMegollaExposito/nexus-erp-inventory": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "desiha078-create/localinvariant": {
+  "npm": "localinvariant",
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "bexpressnakonde-arch/full-bexpress": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "nekoshrimp/Atelier": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Jerrot/mollyvm": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "inspiringbuetalumnae/wob": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "PremB2907/SWIGGY-CAMPUSPOOL": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "LEONXxo/daliy-wallpaper": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Joy-hash-web/cloud-gpu-cost": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "anomalyco/bpack": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "xinyuewu988-oss/ipo-attachment-organizer": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "yuchen-wei3667/EdgeWARN-Website": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "MCEI-TZ/opencode-weather-app": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Rimagination/easyrag": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "chuongmep/bim-skills": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "divinetradesmanbound/apachebench-http-load-testing-tool": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "whitecircle/board-authority-spoofing": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "helviojunior/secmatrix": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "kaka12138momo/fudai-sniffer": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "vovoshi/discordAI_bot-vov4ik": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "DarkPharaohRectify46/patreon-media-downloader": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "xiaoxiaowilliamwang/SJTU-Minhang": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "joecodecreations/gamedev-agent-pipelines": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "crateosai/warehouse-twin": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Leanmcp/papersolver": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Realfromburst/multiple-search-engine-mcp": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Selva3112/CrickVisionProject": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Ray-zuo/DeepDive": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Dippp10-ally/repo-n35-49733489421": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "huzaifahshahid71-ops/Hogwarts-Legacy-iOS": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "umqbb-Liu/adb-screen-assistant": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Dippp10-ally/repo-n37-49733489421": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Raiden-MeixElysia/omarchy-oppo-pad-4-pro": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Dippp10-ally/repo-n32-49733489421": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "RitOnchain/pitcall": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Dippp10-ally/repo-n39-49733489421": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Dippp10-ally/repo-n36-49733489421": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "therealpan/scout": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "congtam88/Tamkun": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "HamzaLY/universal-image-generation": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "StationSheave/repomix-desktop-gui": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "plouis01/ETA-JEPA": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "peteoxenham/cad-ci": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Biubiu82/bambu-breeze": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "RSrivarshan-140/NEXORA-AI1": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "KKKKKPOO/WorkBuddy-Jailbreak": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "yazzang-homelab/dotjjonku-gateway": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "octer-ai/skydive_worker": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "li2xun2/quant-bias-engine": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "unir-dacc/sigaa-mcp": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Yogeshwari2908-max/NEXORA-AI": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Banhmimohanh/adaptive-multi-agent-v3.1": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "lazy-ants/tiny-rogue": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Frittenberger/WebRemoteForQLab": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "ttacit666-eng/literature-download-automation": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "starixs/SeedDive": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Ashutoshpanchall/Glyphmotion": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "huseyinatasoy/vxe-light": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "jahankg/court-map": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "bygaogao/breakout": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "JasChiang/vrm-portrait-fit": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "0rand/deepseek-v41f-1214-tensorfoldzig-2xSparks-MiaAI-Micachi": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "alilog/O12_Cdac_tvm_dec_2026": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "1ayzy/Student-Planner": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "shirahaofficial/RhythmUI": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "vaspkit/canvas": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "larva2333/AvenCores-open-antigravity-patcher": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "pixelartistry/PixelArtistry-NeDO-Blender": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "pedieth/subnet-preflight": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "lazy-ants/solana-sentinel": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "V6lhost/idiots-password-manager": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Srinitha-netha/AI-ChatBot": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "1416218511/shiyinchengzi": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "seteiro/nova-ax16-20l-pcb": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "guhz18/MapleStoryAutoBot": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "mhaskar/langfuse-launcher": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "FelixJiashengFu/freefall-windows": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "lan-noob/affinity-zh-tw-patcher": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "eito-tv/limpiador-eito": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "rpdanko/ezgillespz": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "firstdreamlh/wechat-ilink-muse-kit": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Harrypatria/senior-fde": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "ZSeven-W/craft-flow": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "corpdock-ai/tencent-fde-tccp-prep": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "JayceHuang/dsh-hxm-bdmx": {
+  "npm": "dsh-hxm-bdmx",
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "LambdaTest/embody": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "EmQnNv/face-search-explainer-next-app": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "pangao1990/docs-portal-node-server": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "memeem555/art-check-nextjs": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "NooahKg/signup-fraud-node-server": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "ramadhanmalfath/secnews-express": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "fiyinekisola/auto-issue-creator": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "mikael447/react-profile-photo-check": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "luckyundmaui-commits/candidate-photo-api-js": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "memeem555/next-senior-safety": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "dxc972962-gif/museum-lookup-nextjs": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Lunat0c/express-freelancer-check": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "cuthbert2025/next-host-check": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "dsa393/footprint-node-client": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "lokipoki200q-art/libguide-jsx-widget": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "brossardsohan967-wq/react-vendor-check": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "JoeyJGarcia/creator-search-api-js": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "derviiigustaf-bit/listing-check-nextjs": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "achiangkwee/community-wiki-jsx-widget": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "HaofanYang/express-footprint": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "nexu-io/opendesign-tv": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "liuguowei4/LocalDoc": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "huacnlee/nex": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Orbitmap/orbitmap": {
+  "npm": "orbitmap",
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "huangjunsen0406/vocap": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "agentrail-co/agentrail": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Audrey-cn/agent-dispatch": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "amazon-far/Ora": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "VoxaAILabs/VoxaGame": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Carm1ne6/quant-strategies": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "HiDream-ai/API-World": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "OpenDCAI/Robodive": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "ZaneLiu114514/Trio": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "konlu/VideoHot": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Sandflow-ai/comfyui-dust": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "Tymec/holoburn": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "ieasybooks/waraqa": {
+  "pypi": "waraqa",
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "pibotspace/PiBot": {
+  "npm": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
+ },
+ "OpenSenseNova/SenseNova-Realita": {
+  "pypi": null,
+  "checkedAt": "2026-12-16T17:21:26.652Z"
  }
 }
