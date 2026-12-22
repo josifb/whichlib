@@ -1,4 +1,6 @@
 # whichlib
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-josifb-whichlib-990595ea/badge.svg)](https://www.tensorblock.co/mcp/servers/github-josifb-whichlib-990595ea)
+
 
 The dependency picker for coding agents. Ask which library to use and get a
 scored, verified answer instead of a guess.
